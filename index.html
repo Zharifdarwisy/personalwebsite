@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Home | Zharif Darwisy</title>
+	<link rel="stylesheet" type="text/css" href="css/style2.css">
+
+	<style>
+		.welcome-banner {
+			background-color: indigo;
+			border: 1px solid mediumpurple;
+			padding: 10px 15px;
+			border-radius: 5px;
+			margin-bottom: 20px;
+			font-size: 13px;
+		}
+	</style>
+</head>
+<body>
+	<header class="header">
+		<a href="index.html" class="logo">PERSONAL <span> WEBSITE</span></a>
+
+		<nav>
+			
+			<a href="index.html" class="nav-link active">HOMEPAGE</a>
+			<a href="aboutme.html" class="nav-link">ABOUT ME</a>
+			<a href="education.html" class="nav-link">EDUCATION</a>
+			<a href="gallery.html" class="nav-link">GALLERY</a>
+			<a href="contactme.html"  class="nav-link">CONTACT ME</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="home section">
+			<div class="home-text">
+				<div class="welcome-banner">
+					Welcome to my Personal Website - UiTM Kelantan
+				</div>
+				<p class="subtitle">PERSONAL INFORMATION / 2026</p>
+				<h1>MUHAMMAD ZHARIF DARWISY BIN MOHD FAKRI</h1>
+				<p class="description" id="homeDesc">
+					A short introduction about myself, education, achievements and moments that shape my journey.
+				</p>
+
+				<div class="home-buttons">
+					
+					<button type="button" class="primary-button" style="border-color: white;" onclick="changeGreeting()">HI EVERYONE!</button>
+					<a href="aboutme.html" class="secondary-button">ABOUT ME</a>
+				</div>
+			</div>
+
+			<div class="home-image">
+				<img src="images/hoodie.jpg.jpg" alt="My Portrait">
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<p>&copy; 2026 ZHARIF DARWISY. personal website</p>
+		<a href="index.html">Back to top</a>
+	</footer>
+
+	<script>
+		alert("Welcome to my Personal Website!")
+
+		function changeGreeting() {
+			document.getElementById("homeDesc").innerHTML="Thanks for visiting my website! Click the menu to explore my education, gallery and contacts";
+			document.getElementById("homeDesc").style.color="mediumpurple";
+		}
+	</script>
+</body>
+</html>
